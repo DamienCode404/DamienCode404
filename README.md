@@ -2,7 +2,7 @@
   
 ## About Me
 
-I am a software developer with a Master's degree in Bioinformatics, combining a strong passion for both research and computer science. My work focuses on developing innovative software solutions for various scientific research fields.
+I'm just hanging around.
 
 # GitHub Stats
 
